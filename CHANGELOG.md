@@ -1,5 +1,21 @@
 # Changelog
 
+## [5.1.0](https://github.com/rolehippie/firewall/compare/v5.0.0...v5.1.0) (2026-12-07)
+
+* automated release update [skip ci] ([ba016d6](https://github.com/rolehippie/firewall/commit/ba016d6182a7326768ebcf6a2ca3c0d03833f5b6))
+
+### Dependencies
+
+* **minor:** update dependency community.general to >=14.1.0,<14.2.0 ([#95](https://github.com/rolehippie/firewall/issues/95)) ([17770b0](https://github.com/rolehippie/firewall/commit/17770b0fbef262110df19117fbb3400316971daa))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#94](https://github.com/rolehippie/firewall/issues/94)) ([86fecc7](https://github.com/rolehippie/firewall/commit/86fecc7023132778526305925fc39ab0ef67f50d))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#90](https://github.com/rolehippie/firewall/issues/90)) ([481f707](https://github.com/rolehippie/firewall/commit/481f707003576e201bc675b6a805539e660fcf81))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#91](https://github.com/rolehippie/firewall/issues/91)) ([2d649dd](https://github.com/rolehippie/firewall/commit/2d649dd8790c36c3e4de5656a47c28f383ce1513))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#92](https://github.com/rolehippie/firewall/issues/92)) ([050687f](https://github.com/rolehippie/firewall/commit/050687f848e467858dd5ea943fad22ea035ae7b3))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#97](https://github.com/rolehippie/firewall/issues/97)) ([a52af18](https://github.com/rolehippie/firewall/commit/a52af18b0fd0accaab1e8243884b5b5b6daee760))
+* **mise:** update dependency prek to v0.5.12 ([#93](https://github.com/rolehippie/firewall/issues/93)) ([b31347c](https://github.com/rolehippie/firewall/commit/b31347c2467718d95a82eadd9332c1196e623872))
+* **mise:** update dependency prek to v0.6.0 ([#96](https://github.com/rolehippie/firewall/issues/96)) ([ccd74dd](https://github.com/rolehippie/firewall/commit/ccd74dd944715932a1989859ef7dc0678526e281))
+* **mise:** update dependency prek to v0.6.1 ([#98](https://github.com/rolehippie/firewall/issues/98)) ([7a62dc6](https://github.com/rolehippie/firewall/commit/7a62dc612bb095ef27cda044a4bc3c808138d25a))
+
 ## [5.0.0](https://github.com/rolehippie/firewall/compare/v4.9.0...v5.0.0) (2026-11-23)
 
 * automated release update [skip ci] ([445d62e](https://github.com/rolehippie/firewall/commit/445d62e6948dc5d66ed973f201b3d7fbdfca6e37))
